@@ -234,7 +234,7 @@ define('_SHORTDATESTRING', 'Y/m/d');
  * Z - timezone offset in seconds (i.e. '-43200' to '43200')
  */
 // %%%%%        LANGUAGE SPECIFIC SETTINGS   %%%%%
-define('_CHARSET', 'EUC-KR');
+define('_CHARSET', 'UTF-8');
 define('_LANGCODE', 'ko');
 // change 0 to 1 if this language is a multi-bytes language
 define('XOOPS_USE_MULTIBYTES', '1');
