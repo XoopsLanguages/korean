@@ -21,36 +21,40 @@
       "coverage": 98.3,
       "provided": 3044,
       "required": 3098,
-      "updated": "2026-05-04",
+      "updated": "2026-12-23",
       "download": "https://github.com/XoopsLanguages/korean/releases/download/latest/korean-core-2.7.0.zip",
-      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json"
+      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json",
+      "revision": 2
     },
     "2.7.1": {
       "lifecycle": "active",
       "coverage": 98.3,
       "provided": 3044,
       "required": 3098,
-      "updated": "2026-07-25",
+      "updated": "2026-12-23",
       "download": "https://github.com/XoopsLanguages/korean/releases/download/latest/korean-core-2.7.1.zip",
-      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json"
+      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json",
+      "revision": 2
     },
     "2.7.3": {
       "lifecycle": "active",
       "coverage": 0.0,
       "provided": 0,
       "required": 0,
-      "updated": "2026-09-13",
+      "updated": "2026-12-23",
       "download": "https://github.com/XoopsLanguages/korean/releases/download/latest/korean-core-2.7.3.zip",
-      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json"
+      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json",
+      "revision": 2
     },
     "2.7.4": {
       "lifecycle": "active",
       "coverage": 0.0,
       "provided": 0,
       "required": 0,
-      "updated": "2026-09-13",
+      "updated": "2026-12-23",
       "download": "https://github.com/XoopsLanguages/korean/releases/download/latest/korean-core-2.7.4.zip",
-      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json"
+      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json",
+      "revision": 2
     },
     "2.7.5": {
       "lifecycle": "active",
@@ -59,7 +63,8 @@
       "required": 3249,
       "updated": "2026-12-23",
       "download": "https://github.com/XoopsLanguages/korean/releases/download/latest/korean-core-2.7.5.zip",
-      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json"
+      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/korean/master/manifest.json",
+      "revision": 2
     },
     "2.8.0": {
       "lifecycle": "active",
@@ -72,7 +77,7 @@
       "compatible_versions": [
         "2.8.0-Alpha1"
       ],
-      "revision": 2
+      "revision": 3
     }
   },
   "modules": {},

@@ -141,7 +141,7 @@ define('ERR_READ_MAINFILE', '읽기 위해 %s을(를) 열 수 없습니다.');
 define('ERR_INVALID_DBCHARSET', "character set '%s' 은 지원되지 않습니다.");
 define('ERR_INVALID_DBCOLLATION', "collation '%s' 은 지원되지 않습니다.");
 define('ERR_CHARSET_NOT_SET', 'XOOPS 데이타베이스의 Default character set이 지정되어 있지 않습니다.');
-define('_INSTALL_CHARSET', 'EUC-KR');
+define('_INSTALL_CHARSET', 'UTF-8');
 define('SUPPORT', '지원');
 define('LOGIN', '인증');
 define('LOGIN_TITLE', '인증');
