@@ -208,3 +208,12 @@ define('_WEBSITE_CENSOR_REPLACE', '이런');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [korean] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', '비밀번호 표시');
+define('ADMIN_HIDE_PASSWORDS', '비밀번호 숨기기');
+define('ERR_PASSWORD_CHARACTER', '비밀번호에 사용할 수 없는 문자가 포함되어 있습니다.');
+define('TOGGLE_NAVIGATION', '탐색 메뉴 전환');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', '이 폴더에 XOOPS 라이브러리가 설치되어 있지 않습니다. vendor/autoload.php 또는 XMF 라이브러리가 없습니다. 라이브러리가 포함된 릴리스 패키지를 사용하거나 소스 코드의 루트 폴더에서 "composer install"을 실행하세요.');

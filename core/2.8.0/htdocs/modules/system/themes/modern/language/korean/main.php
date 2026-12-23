@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', '링크');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', '항목');
+
+// ---- scaffolded for [korean] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', '설치된 버전에 해당하는 공개된 보안 권고가 없습니다(Packagist로 확인).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', '보안 권고 확인을 사용할 수 없습니다.');

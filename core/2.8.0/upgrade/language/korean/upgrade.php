@@ -37,3 +37,6 @@ define('_CONTINUE', '계속');
 define('XOOPS_ERROR_ENCOUNTERED', '오류');
 define('XOOPS_ERROR_SEE_BELOW', '메시지는 아래를 참조하세요.');
 define('_FILE_ACCESS_ERROR', '%s 파일에 액세스할 수 없습니다.');
+
+// ---- scaffolded for [korean] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', '탐색 메뉴 전환');

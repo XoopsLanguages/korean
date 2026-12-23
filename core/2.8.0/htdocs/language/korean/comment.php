@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', '댓글 비활성화');
 define('_CM_USER', '이름');
 define('_CM_EMAIL', '이메일');
 define('_CM_URL', '웹사이트');
+
+// ---- scaffolded for [korean] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', '댓글을 저장할 수 없습니다.');

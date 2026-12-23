@@ -37,3 +37,33 @@ define('THEME_INBOX_LINK', '받은 편지함을 보려면 여기를 클릭하세
 
 // Toolbar
 define('THEME_TOOLBAR_EDIT_THIS_BLOCK', '이 블록 편집');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', '블록 편집');
+define('THEME_TOOLBAR_SETTINGS', '설정');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', '시스템 구성');
+define('THEME_TOOLBAR_PREFERENCES', '환경 설정');
+define('THEME_TOOLBAR_SYSTEM_MODULE', '시스템 모듈');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', '일반 설정');
+define('THEME_TOOLBAR_MENUS', '메뉴');
+define('THEME_TOOLBAR_LANGUAGES', '언어');
+define('THEME_TOOLBAR_TOOLS', '도구');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', '시스템 옵션');
+define('THEME_TOOLBAR_MODULES', '모듈');
+define('THEME_TOOLBAR_BLOCKS', '블록');
+define('THEME_TOOLBAR_TEMPLATES', '템플릿');
+define('THEME_TOOLBAR_MAINTENANCE', '유지 관리');
+define('THEME_TOOLBAR_DEBUGMODE', '디버그 모드');
+define('THEME_TOOLBAR_THIS_MODULE', '이 모듈');
+define('THEME_TOOLBAR_USER_TOOLS', '사용자');
+define('THEME_TOOLBAR_USERS', '사용자 목록');
+define('THEME_TOOLBAR_GROUPS', '그룹');
+define('THEME_TOOLBAR_RANKS', '등급');
+define('THEME_TOOLBAR_FIND', '찾기');
+define('THEME_TOOLBAR_MAIL', '메일');
+define('THEME_TOOLBAR_COMMENTS', '댓글');
+define('THEME_TOOLBAR_IMAGE_TOOLS', '이미지');
+define('THEME_TOOLBAR_IMAGES', '이미지 목록');
+define('THEME_TOOLBAR_AVATARS', '아바타');
+define('THEME_TOOLBAR_SMILIES', '이모티콘');
+define('THEME_TOOLBAR_BANNERS', '배너');

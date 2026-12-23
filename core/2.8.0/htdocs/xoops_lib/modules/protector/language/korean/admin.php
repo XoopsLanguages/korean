@@ -11,7 +11,7 @@ define('_AM_TH_에이전트', 'AGENT');
 define('_AM_TH_TYPE', '종류');
 define('_AM_TH_DESCRIPTION', '상세정보');
 define('_AM_TH_BADIPS','잘못된 IP<br><br><span style="font-weight:normal;">각 IP을 한 줄에 기록합니다<br>공백은 모든 IP가 허용됨을 의미합니다</span>');
-define('_AM_TH_GROUP1IPS','그룹에 허용되는 IP=1<br><br><span style="font-weight:normal;">각 IP을 한 줄에 씁니다.<br>192.168. 192.168.*<br>blank는 모든 IP가 허용됨을 의미합니다</span>');
+define('_AM_TH_GROUP1IPS','그룹 1 허용 IP<br><br><span style="font-weight:normal;">한 줄에 주소 또는 접두어를 하나씩 입력하세요. 접두어는 점 또는 콜론으로 끝납니다(192.168. 또는 2001:db8:).<br>현재 IP를 포함하거나, 모든 IP를 허용하려면 비워 두세요.</span>');
 define('_AM_LABEL_COMPACTLOG', '로그를 컴팩트화');
 define('_AM_BUTTON_COMPACTLOG', '컴팩트화 실행');
 define('_AM_JS_COMPACTLOGCONFIRM', '중복된(IP,Type) 레코드를 삭제처리합니다.');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', '지난 한 시간');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [korean] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', '두 목록 모두 저장되지 않았습니다. 현재 IP를 포함하는 올바른 그룹 1 주소 또는 접두어를 입력하거나, 모든 IP를 허용하려면 비워 두세요.');

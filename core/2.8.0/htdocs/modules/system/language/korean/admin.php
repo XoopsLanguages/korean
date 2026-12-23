@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', '사용량');
 define('_AM_SYSTEM_ACTIVE', '활성');
 define('_AM_SYSTEM_MENUS', '메뉴');
 define('_AM_SYSTEM_MENUS_DESC', '사이트 탐색 메뉴 관리');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', '언어');
+define('_AM_SYSTEM_LANGUAGES_DESC', '설치된 UI 로캘, 언어팩 상태, 사이트 번역 재정의를 관리합니다.');

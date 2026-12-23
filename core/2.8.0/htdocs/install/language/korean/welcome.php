@@ -19,7 +19,7 @@ $content = '
 <h3>요구사항</h3>
 <ul>
     <li>WWW 서버(<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS 등)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 이상, 8.4+ 권장</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 이상, 8.5+ 권장</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 이상, 8.4.5+ 권장 </li>
 </ul>
 <h3>설치 전 준비</h3>

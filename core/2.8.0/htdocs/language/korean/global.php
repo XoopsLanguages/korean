@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [korean] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', '비밀번호 표시');
+define('_HIDE_PASSWORD', '비밀번호 숨기기');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', '계정이 저장되지 않았습니다: 현재 등급을 읽을 수 없습니다. 다시 시도해 주세요.');
+define('_XOBJ_ERR_LEVEL_DEVICES', '계정이 활성화되지 않았습니다: 기억된 기기를 해제할 수 없습니다. 다시 시도해 주세요.');
+define('_XOBJ_ERR_LEVEL_CHANGED', '계정이 저장되지 않았습니다: 그 사이에 다른 사용자가 등급을 변경했습니다. 계정을 다시 불러온 후 다시 시도해 주세요.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', '계정을 저장할 수 없습니다.');

@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', '테이블 검사');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', '테이블 분석');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', '개 레코드');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', '테이블 최적화');
+
+// ---- scaffolded for [korean] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', '덤프 디렉터리를 만들거나 보호할 수 없어 덤프가 기록되지 않았습니다.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', '덤프는 기록되었지만 권한을 소유자 전용(0600)으로 제한할 수 없었습니다. 서버에 그대로 두기 전에 파일을 확인하세요.');

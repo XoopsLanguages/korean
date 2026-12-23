@@ -145,3 +145,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '%s명의 사용자를 찾았습니다');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', '그런 사용자가 없습니다');
+
+// ---- scaffolded for [korean] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', '이메일 주소가 올바르지 않습니다');

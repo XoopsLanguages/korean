@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "'대기 콘텐츠' 블록은 XO
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', '블록 높이 (줄)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', '언어');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', '언어 표시 방식');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', '국기 격자');
+define('_MB_SYSTEM_LANGUAGE_BOTH', '국기와 자국어 이름');
+define('_MB_SYSTEM_LANGUAGE_NAMES', '자국어 이름만');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', '드롭다운');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', '열 수(1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', '국기 너비(픽셀, 16–48)');

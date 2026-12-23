@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'XOOPS 사용에 대한 추가 도움과 정보가
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer 패키지');
 
+
+// ---- scaffolded for [korean] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', '편집기');
+define('_OXYGEN_DARK_MODE', '다크 모드');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', '설치된 버전에 해당하는 공개된 보안 권고가 없습니다(Packagist로 확인).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', '보안 권고 확인을 사용할 수 없습니다.');

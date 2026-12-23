@@ -69,3 +69,8 @@ define('_BANNERS_NO_FLASH', '>죄송합니다. Flash (.swf) 파일은 더 이상
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGIN_OK', 'OK');
+
+// ---- scaffolded for [korean] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', '배너 클라이언트 영역에서 로그아웃하시겠습니까?');
+define('_BANNERS_LOGGED_OUT', '배너 클라이언트 영역에서 로그아웃했습니다.');
+define('_BANNERS_SEND_STATS_CONFIRM', '배너 %d의 통계를 계정 이메일 주소로 보내시겠습니까?');

@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', '너비:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', '높이:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', '위키 링크');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', '위키 페이지:');
+
+// ---- scaffolded for [korean] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3 오디오');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'MP3 URL (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', '이미지를 업로드할 수 없습니다:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', '이미지가 이 이미지 카테고리에서 허용하는 크기보다 큽니다.');

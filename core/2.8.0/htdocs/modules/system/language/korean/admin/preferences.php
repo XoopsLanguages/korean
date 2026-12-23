@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', '2단계 인증');
 define('_MD_AM_TWOFACTORMODEDSC', '끄기는 각 회원의 등록을 유지하면서 모든 2단계 인증 확인을 일시 중지합니다. 선택은 회원이 인증 앱이나 이메일 코드를 등록할 수 있게 하며, 이미 등록한 회원에게 인증을 요청합니다.');
 define('_MD_AM_TWOFACTORMODE_OFF', '끄기(일시 중지됨)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', '선택');
+
+// ---- scaffolded for [korean] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', '편집기');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'SCEditor 도구 모음 버튼');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'SCEditor 도구 모음에 표시할 버튼입니다. 표준 순서와 그룹은 유지되며, 버튼을 숨기려면 선택을 해제하세요. mp3 버튼은 textsanitizer config.php(xoops_data/configs/textsanitizer/)에서 mp3 확장이 켜져 있을 때만 표시됩니다.');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditor 플러그인');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', '불러올 SCEditor 선택 플러그인입니다: autosave(전송하지 않은 텍스트 복원), autoyoutube(붙여넣은 YouTube 링크를 동영상으로 변환), plaintext(일반 텍스트로 붙여넣기), undo(실행 취소/다시 실행 기록).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'SCEditor에서 이모티콘을 사용하시겠습니까?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', '이모티콘 버튼을 표시하고, 입력하는 동안 스마일리 코드를 이미지로 바꿉니다. 스마일리는 시스템 > 스마일리에서 가져옵니다.');
+define('_MD_AM_SCEDITOR_RESIZE', 'SCEditor 크기 조절을 허용하시겠습니까?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', '사용자가 아래쪽 가장자리를 끌어 편집기 크기를 조절할 수 있게 합니다.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', '내용에 맞춰 SCEditor를 확장하시겠습니까?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', '텍스트가 늘어날수록 편집기의 높이를 자동으로 키웁니다.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'SCEditor에서 맞춤법 검사를 사용하시겠습니까?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', '입력하는 동안 브라우저의 맞춤법 검사기를 사용합니다.');
+define('_MD_AM_SCEDITOR_WIDTH', 'SCEditor 너비');
+define('_MD_AM_SCEDITOR_WIDTHDSC', '기본 너비입니다(예: 100% 또는 600px). 자체 너비를 지정하는 모듈은 그 값을 유지합니다.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'SCEditor 높이');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', '기본 높이입니다(예: 400px). 자체 높이를 지정하는 모듈은 그 값을 유지합니다.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'SCEditor 이미지 드롭 카테고리');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', '편집기에 끌어다 놓거나 붙여넣은 이미지를 받을 이미지 카테고리의 ID입니다(시스템 > 이미지 참조). 0이면 사용하지 않습니다. 로그인한 사용자 중 해당 카테고리에 업로드할 수 있는 사용자만 이미지를 놓을 수 있습니다.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— 사이트 기본값 —');

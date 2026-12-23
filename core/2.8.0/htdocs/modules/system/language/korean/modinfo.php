@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', '개인 메시지');
 define('_MI_SYSTEM_MENUS_ACTIVE', '메뉴 시스템 활성화');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', '사이트 탐색을 위한 내장 메뉴 관리 시스템 활성화');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', '언어 관리 사용');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', '로캘 레지스트리, 언어 팩, 상태 점검 및 사이트 번역 재정의를 관리합니다.');
 define('_MI_SYSTEM_BNAME14', '언어 전환기');

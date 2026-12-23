@@ -124,3 +124,21 @@ define('_US_DESCRIPTIONMAX', '최대 길이: %s');
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', '정말로 로그아웃하시겠습니까?');
 
+
+// ---- scaffolded for [korean] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', '비밀번호에 사용할 수 없는 문자가 포함되어 있습니다.');
+define('_US_PWDTOOLONG', '비밀번호가 최대 길이를 초과했습니다.');
+define('_US_FORGETDEVICES', '기억된 기기 해제');
+define('_US_FORGETDEVICES_CONFIRM', '이 계정을 기억하고 있는 모든 기기에서 자동 로그인을 중지하시겠습니까? 각 기기는 다음에 비밀번호를 요구합니다. 다른 기기에서 이미 열려 있는 세션은 종료될 때까지 유지됩니다. 해당 세션도 종료하려면 비밀번호를 변경하세요.');
+define('_US_FORGETDEVICES_DONE', '기억된 기기를 해제했습니다. 각 기기는 다음에 비밀번호를 요구합니다.');
+define('_US_FORGETDEVICES_FAILED', '기억된 기기를 해제할 수 없습니다. 나중에 다시 시도해 주세요.');
+define('_US_REMEMBER_NOT_CLEARED', '이 기기에 기억된 로그인을 서버에서 해제할 수 없었습니다. 기기 소유자는 계정 설정의 “기억된 기기 해제”로 중지할 수 있습니다.');
+define('_US_LOGOUT_UNCONFIRMED', '이 기기는 로그아웃되었지만, 기억된 로그인이 취소되었는지 사이트에서 확인할 수 없었습니다. 쿠키가 복사되었다고 의심되면 “기억된 기기 해제”를 사용하거나 비밀번호를 변경하세요.');
+define('_US_REMEMBER_NOT_SAVED', '로그인되었지만 이 기기를 기억하지 못했습니다. 다음에는 비밀번호를 입력해야 합니다.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', '관리자');
+define('_US_GROUP_USERS', '등록회원');
+define('_US_GROUP_ANONYMOUS', '손님');
+define('_US_LANGUAGE', '언어');
+define('_US_LANGUAGE_DESC', '계정에서 사용할 언어를 선택하세요.');
