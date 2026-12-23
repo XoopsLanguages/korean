@@ -1,8 +1,8 @@
 <?php
 
-define('_AM_SYSTEM_LANGUAGES_FLAG', '플래그(선택사항)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', '자동 플래그(언어 기준)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', '플래그가 자동으로 할당됩니다. 이미지/플래그에서 로컬 PNG를 선택하여 재정의하거나 파일 이름을 지워 자동 선택을 복원하세요.');
+define('_AM_SYSTEM_LANGUAGES_FLAG', '국기(선택사항)');
+define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', '자동 국기(언어 기준)');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', '국기가 자동으로 할당됩니다. images/flags에서 다른 것을 선택하거나, 자동 국기를 선택해 되돌리세요.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', '결과 다운로드');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', '다운로드 및 설치됨');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', '브라우저로 ZIP 전송됨(설치되지 않음)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d 소스 파일이 업데이트되
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', '코드 미리보기');
 define('_AM_SYSTEM_LANGUAGES_FILTER', '언어 이름 또는 코드로 필터링');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', '선택됨(숨겨진 행 포함):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', '새 방문자에게 브라우저 언어가 여기에서 활성화되어 있으면 해당 언어로 표시');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', '그렇지 않으면 새 방문자에게 기본 언어가 표시됩니다. 언어 블록과 사용자 프로필의 언어가 항상 우선합니다.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', '번역 캐시 삭제');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', '수동 편집 후 번역을 새로 고칩니다. 또한 렌더링된 모든 Smarty 출력 캐시를 지웁니다.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', '번역 및 렌더링된 Smarty 출력 캐시가 지워졌습니다.');

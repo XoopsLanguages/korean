@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', '사이트 탐색을 위한 내장 메뉴
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', '언어 관리 사용');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', '로캘 레지스트리, 언어 팩, 상태 점검 및 사이트 번역 재정의를 관리합니다.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', '브라우저 언어로 시작');
 define('_MI_SYSTEM_BNAME14', '언어 전환기');
